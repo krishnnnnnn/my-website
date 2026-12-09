@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admission Registration</title>
+
+  <!-- This line connects the CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top heading -->
+  <header>
+    <h1>ABC College of Engineering</h1>
+    <p>New Student Admission Registration</p>
+  </header>
+
+  <!-- Form box -->
+  <div class="form-box">
+
+    <form action="#" method="post">
+
+      <h2>Personal Details</h2>
+
+      <label>Full Name</label>
+      <input type="text" name="fullname" placeholder="Enter your full name" required>
+
+      <label>Father's Name</label>
+      <input type="text" name="fathername" placeholder="Enter father's name" required>
+
+      <label>Date of Birth</label>
+      <input type="date" name="dob" required>
+
+      <label>Gender</label>
+      <div class="gender">
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+      </div>
+
+      <h2>Contact Details</h2>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="example@gmail.com" required>
+
+      <label>Mobile Number</label>
+      <input type="text" name="mobile" placeholder="10 digit mobile number" required>
+
+      <label>Address</label>
+      <textarea name="address" rows="4" placeholder="Enter your full address"></textarea>
+
+      <h2>Academic Details</h2>
+
+      <label>12th Percentage</label>
+      <input type="number" name="percentage" placeholder="Example: 85" required>
+
+      <label>Select Branch</label>
+      <select name="branch">
+        <option value="">-- Choose Branch --</option>
+        <option value="aiml">AI and ML</option>
+        <option value="cse">Computer Science</option>
+        <option value="it">Information Technology</option>
+        <option value="ece">Electronics</option>
+        <option value="me">Mechanical</option>
+      </select>
+
+      <!-- Checkbox -->
+      <div class="declaration">
+        <input type="checkbox" name="agree" required>
+        I confirm that all the details above are correct.
+      </div>
+
+      <!-- Buttons -->
+      <button type="submit">Submit</button>
+      <button type="reset" class="reset">Reset</button>
+
+    </form>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 ABC College of Engineering</p>
+  </footer>
+
+</body>
+</html>
