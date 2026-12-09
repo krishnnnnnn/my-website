@@ -1,0 +1,100 @@
+/* ---------- Whole page ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+  margin: 0;
+}
+
+/* ---------- Top heading ---------- */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+/* ---------- White form box ---------- */
+.form-box {
+  background-color: white;
+  width: 90%;
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+/* ---------- Section headings ---------- */
+h2 {
+  color: #1e3a8a;
+  border-bottom: 2px solid #1e3a8a;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+/* ---------- Labels (small titles above boxes) ---------- */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* ---------- Text boxes, date, dropdown, address ---------- */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Box changes color when you click inside it */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1e3a8a;
+  background-color: #f0f6ff;
+}
+
+/* ---------- Gender and checkbox lines ---------- */
+.gender,
+.declaration {
+  margin-top: 10px;
+}
+
+.declaration {
+  margin-top: 20px;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #16a34a;
+}
+
+.reset {
+  background-color: gray;
+}
+
+/* ---------- Bottom line ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: gray;
+}
